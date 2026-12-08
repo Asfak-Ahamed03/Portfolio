@@ -44,3 +44,5 @@ If you use the Web3Forms key, add it as an environment variable on the host.
 3D models (CC BY 4.0, credited in the footer):
 "Gaming Desktop PC" by Yolala1232 and "Stylized planet" by cmzw.
 Template originally by Sanidhya Kumar Verma (MIT, see LICENSE.md).
+# Portfolio
+Personal portfolio website showcasing my projects, technical skills, experience, and achievements as a Software Engineering undergraduate.
